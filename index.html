@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Invitation | 10 & 11 February 2027</title>
+<!-- Fonts: Cinzel Decorative (headings), Cormorant Garamond (body), Great Vibes (names), Noto Serif Tamil (Tamil text) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Noto+Serif+Tamil:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#6b0f1a;--deep:#4a0a12;--gold:#c9a24b;--gold2:#f0d58c;--cream:#fbf3e4;--rose:#f6d5d9;--mint:#dcebd8;--ink:#3a1c1f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cormorant Garamond',serif;font-size:1.25rem;line-height:1.7;color:var(--ink);background:var(--cream);overflow-x:hidden}
+h1,h2,h3{font-family:'Cinzel Decorative',serif;color:var(--maroon);font-weight:700;line-height:1.25}
+.names,.script{font-family:'Great Vibes',cursive;font-weight:400}
+.ta{font-family:'Noto Serif Tamil',serif;color:var(--gold)}
+section{position:relative;padding:5rem 1.25rem;text-align:center}
+.wrap{max-width:980px;margin:auto}
+.gold-text{background:linear-gradient(90deg,#b8862b,var(--gold2),#b8862b);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Loader ---------- */
+#loader{position:fixed;inset:0;z-index:100;background:var(--deep);display:grid;place-items:center;transition:opacity .8s,visibility .8s}
+#loader.done{opacity:0;visibility:hidden}
+#loader svg{width:140px;animation:spin 6s linear infinite}
+#loader p{color:var(--gold2);letter-spacing:.3em;margin-top:1rem;font-size:1rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- Welcome ---------- */
+#welcome{min-height:100vh;display:grid;place-items:center;color:var(--cream);overflow:hidden;
+  background:radial-gradient(circle at 50% 35%,#8a1626 0,var(--maroon) 45%,var(--deep) 100%)}
+#welcome .mandala{position:absolute;width:min(130vw,900px);opacity:.22;animation:spin 120s linear infinite;top:50%;left:50%;margin:calc(min(130vw,900px)/-2) 0 0 calc(min(130vw,900px)/-2)}
+#welcome .frame{position:relative;z-index:2;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:8px;padding:3rem 1.5rem 3.5rem;max-width:640px;width:calc(100% - 2rem);background:rgba(74,10,18,.55);backdrop-filter:blur(3px)}
+#welcome small{font-size:1.2rem;letter-spacing:.15em;color:var(--gold2)}
+#welcome h1{color:var(--gold2);font-size:clamp(1.8rem,6.5vw,3.2rem);margin:.5rem 0}
+.names{font-size:clamp(2.6rem,10vw,4.6rem);line-height:1.15;color:var(--cream)}
+.names i{font-size:.6em;color:var(--gold);padding:0 .3em}
+.gopuram{position:absolute;bottom:0;left:0;width:100%;height:120px;z-index:1;opacity:.9}
+.btn{display:inline-block;margin-top:1.8rem;padding:.8rem 2.2rem;border:1.5px solid var(--gold);color:var(--maroon);background:linear-gradient(135deg,var(--gold2),var(--gold));font:700 1rem 'Cinzel Decorative',serif;letter-spacing:.06em;border-radius:40px;cursor:pointer;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.btn:hover,.btn:focus-visible{transform:translateY(-3px);box-shadow:0 8px 22px rgba(201,162,75,.55)}
+.btn.line{background:transparent;color:var(--maroon);border-color:var(--maroon)}
+.btn.line:hover{background:var(--maroon);color:var(--gold2)}
+
+/* ---------- Main ---------- */
+#main{display:none}
+#main.show{display:block}
+.divider{display:block;margin:1rem auto 2rem;width:min(320px,80%)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+.paper{background:linear-gradient(180deg,#fff9ee,var(--cream))}
+.msg p{max-width:660px;margin:0 auto 1rem}
+.couple{margin:1.5rem 0}
+.couple .names{color:var(--maroon);font-size:clamp(2.4rem,9vw,4rem)}
+.blessing{font-style:italic;color:var(--maroon);margin-top:1.5rem}
+.art{width:120px;margin:0 auto 1rem;display:block}
+
+/* Events */
+#events{background:linear-gradient(180deg,var(--rose),#fdf0ee)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:2rem;margin-top:2.5rem}
+.card{position:relative;background:var(--cream);padding:2.4rem 1.5rem;border:1.5px solid var(--gold);outline:1px solid var(--gold);outline-offset:-9px;box-shadow:0 14px 40px rgba(107,15,26,.18);transition:transform .4s,box-shadow .4s}
+.card:hover{transform:translateY(-8px);box-shadow:0 22px 50px rgba(107,15,26,.28)}
+.card .ico{font-size:2.4rem}
+.card h3{font-size:1.5rem;margin:.3rem 0}
+.card .date{font-size:1.6rem;font-weight:600;color:var(--maroon)}
+.card .time{color:#9a6b12;font-style:italic;margin-bottom:.8rem}
+.card ul{list-style:none}
+.card li{padding:.25rem 0;border-top:1px dashed rgba(201,162,75,.6)}
+.card li:first-child{border-top:0}
+.card.m{background:linear-gradient(160deg,var(--maroon),var(--deep));color:var(--cream)}
+.card.m h3,.card.m .date{color:var(--gold2)}
+.card.m .time{color:var(--gold)}
+
+/* Countdown */
+#count{background:var(--maroon);color:var(--cream);overflow:hidden}
+#count h2{color:var(--gold2)}
+.timer{display:flex;gap:clamp(.6rem,3vw,1.6rem);justify-content:center;flex-wrap:wrap;margin-top:2rem}
+.box{width:clamp(70px,20vw,130px);padding:1rem .3rem;border:1.5px solid var(--gold);border-radius:50% 50% 12px 12px/38% 38% 12px 12px;background:rgba(0,0,0,.2)}
+.box b{display:block;font:700 clamp(1.6rem,6vw,2.8rem)/1.1 'Cinzel Decorative',serif;color:var(--gold2)}
+.box span{font-size:1rem;letter-spacing:.1em}
+
+/* Venue */
+#venue{background:var(--mint)}
+.map{margin:2rem auto 0;max-width:860px;border:3px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;border-radius:6px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.18)}
+.map iframe{width:100%;height:380px;border:0;display:block}
+
+/* Gallery */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:1rem;margin-top:2rem}
+.pic{position:relative;overflow:hidden;aspect-ratio:4/5;border:2px solid var(--gold);cursor:pointer}
+.pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
+.pic figcaption{position:absolute;inset:auto 0 0;padding:1.2rem .5rem .6rem;color:var(--cream);background:linear-gradient(transparent,rgba(74,10,18,.85));transform:translateY(100%);transition:transform .4s}
+.pic:hover img{transform:scale(1.1) rotate(1deg)}
+.pic:hover figcaption{transform:none}
+
+/* Closing */
+#close{background:radial-gradient(circle at 50% 0,#8a1626,var(--deep));color:var(--cream);overflow:hidden}
+#close h2{color:var(--gold2);font-size:clamp(1.4rem,5vw,2.4rem);max-width:760px;margin:0 auto 1.2rem}
+#close p{max-width:620px;margin:0 auto}
+#close .names{font-size:clamp(2.2rem,8vw,3.6rem);color:var(--gold2);margin-top:1.6rem}
+footer{background:#2d060b;color:var(--gold);text-align:center;padding:1rem;font-size:.95rem}
+
+/* Floating controls & petals */
+.fab{position:fixed;right:16px;z-index:60;width:50px;height:50px;border-radius:50%;border:1.5px solid var(--gold);background:var(--maroon);color:var(--gold2);font-size:1.3rem;cursor:pointer;display:none;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .3s;text-decoration:none}
+.fab.show{display:grid}.fab:hover{transform:scale(1.12)}
+#music{bottom:16px}#wa{bottom:76px;background:#1f8f4e}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.petal{position:absolute;top:-30px;border-radius:150% 0 150% 0;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.wishbox{max-width:620px;margin:0 auto;text-align:left}
+.wishbox input,.wishbox textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--gold);padding:.6rem .9rem;margin:.25rem 0 1rem}
+.wishbox .btn{margin-top:0;cursor:pointer}
+#wCount{margin-top:2rem;text-align:center;color:var(--maroon);font-weight:700}
+#wishList{list-style:none;display:grid;grid-auto-flow:column;grid-template-rows:repeat(5,auto);grid-auto-columns:100%;column-gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;border:1.5px solid var(--gold);background:#fff9ee}
+#wishList li{min-width:0;scroll-snap-align:start;padding:1rem 1.25rem;border-bottom:1px solid var(--gold);overflow-wrap:anywhere;white-space:pre-line}
+#wishList strong{display:block;color:var(--maroon)}
+#thanks{margin:auto;max-width:440px;width:calc(100% - 2rem);padding:2rem 1.5rem;text-align:center;background:var(--cream);color:var(--ink);border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-9px}
+#thanks::backdrop{background:rgba(74,10,18,.7)}
+#wNav{display:flex;justify-content:flex-end;gap:.75rem;margin-top:.75rem}
+#wNav[hidden]{display:none}
+#wNav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold);background:var(--maroon);color:var(--gold2);font-size:1.4rem;cursor:pointer}
+#wNav button:disabled{opacity:.35;cursor:default}
+#wishList{scrollbar-width:none}
+#wishList::-webkit-scrollbar{display:none}
+img,svg,iframe{max-width:100%}
+h1,h2,h3{overflow-wrap:break-word}
+#wNav{justify-content:center}
+@media (max-width:600px){
+  body{font-size:1.1rem}
+  section{padding:3.5rem 1rem}
+  h2{font-size:1.5rem}
+  #welcome .frame{padding:2rem 1rem 2.5rem}
+  .map iframe{height:280px}
+  .btn{padding:.8rem 1.4rem}
+  footer{padding-bottom:140px}
+}
+html,body{overflow-x:clip}
+/* ---------- Phone fixes ---------- */
+#main,section,footer{max-width:100%}
+section{overflow:hidden}
+#welcome{grid-template-columns:minmax(0,1fr);justify-items:center}
+#welcome .frame{min-width:0}
+#welcome .names{font-size:clamp(2.2rem,11vw,4.6rem);overflow-wrap:anywhere}
+@media (max-width:480px){
+  #welcome .names span,#welcome .names i{display:block}
+  #welcome small{font-size:1rem;letter-spacing:.08em}
+}
+#welcome,#petals{contain:paint}
+@media (max-width:600px){
+  #welcome .mandala{width:70%;left:15%;margin:0;top:calc(50% - 35vw)}
+}
+@media (max-width:900px){
+  #welcome .mandala{display:none}
+  .reveal{transform:none}
+}
+@supports (min-height:100dvh){#welcome{min-height:100dvh}}
+</style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader"><div style="text-align:center"><div id="loadArt"></div><p>LOADING BLESSINGS…</p></div></div>
+<div id="petals" aria-hidden="true"></div>
+
+<!-- ============ SECTION 1: WELCOME ============ -->
+<header id="welcome">
+  <div class="mandala" data-mandala></div>
+  <div class="frame">
+    <p class="ta" data-k="tamilTitle"></p>
+    <small data-k="welcomeLine"></small>
+    <h1 data-k="heading"></h1>
+    <div class="names"><span data-k="bride"></span><i>&amp;</i><span data-k="groom"></span></div>
+    <p style="margin-top:.8rem;color:var(--gold2)" data-k="welcomeDates"></p>
+    <button class="btn" id="openBtn">Open Invitation</button>
+  </div>
+  <!-- Temple gopuram silhouette (decorative) -->
+  <svg class="gopuram" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#2d060b" stroke="#c9a24b" stroke-width="2" d="M0 120V95h330V80h60V62h60V45h60V30h40V14h20V0h20V14h20V30h40V45h60V62h60V80h60V95h450V120z" transform="translate(300 0) scale(.5 1)"/><path fill="#2d060b" stroke="#c9a24b" stroke-width="2" d="M0 120V80h100V50h80V30h60V120zM960 120V30h60V50h80V80h100V120z" opacity=".9"/><rect y="104" width="1200" height="16" fill="#2d060b"/></svg>
+</header>
+
+<main id="main">
+<!-- ============ SECTION 2: INVITATION ============ -->
+<section class="paper msg" id="invite"><div class="wrap reveal">
+  <svg class="art" viewBox="0 0 120 120" aria-hidden="true"><use href="#lamp"/></svg>
+  <p class="ta" data-k="blessTamil"></p>
+  <h2 data-k="inviteTitle"></h2>
+  <svg class="divider" data-kolam viewBox="0 0 320 24" aria-hidden="true"></svg>
+  <p data-k="inviteMsg1"></p><p data-k="inviteMsg2"></p>
+  <div class="couple"><div class="names"><span data-k="bride"></span> &amp; <span data-k="groom"></span></div>
+    <p data-k="brideParents"></p><p data-k="groomParents"></p></div>
+  <p class="blessing" data-k="blessing"></p>
+</div></section>
+
+<!-- ============ SECTION 3: EVENTS ============ -->
+<section id="events"><div class="wrap reveal">
+  <h2>Celebrations</h2>
+  <svg class="divider" data-kolam viewBox="0 0 320 24" aria-hidden="true"></svg>
+  <div class="cards">
+    <article class="card">
+      <div class="ico">🪔</div><h3>Reception</h3>
+      <div class="date" data-k="recDate"></div><div class="time" data-k="recTime"></div>
+      <ul><li>DJ Music</li><li>Food &amp; Refreshments</li><li>Dance &amp; Celebration</li><li>Photography</li><li>Fun, Family &amp; Memories</li></ul>
+    </article>
+    <article class="card m">
+      <div class="ico">🌺</div><h3>Marriage</h3>
+      <div class="date" data-k="wedDate"></div><div class="time" data-k="wedTime"></div>
+      <ul><li>Traditional Tamil Wedding Ceremony</li><li>Blessings &amp; Celebrations</li><li>Refreshments &amp; Tiffins</li><li>Photography</li></ul>
+    </article>
+  </div>
+</div></section>
+
+<!-- ============ SECTION 4: COUNTDOWN ============ -->
+<section id="count"><div class="wrap reveal">
+  <h2>Counting Down To Our Muhurtham</h2>
+  <div class="timer" id="timer" aria-live="off">
+    <div class="box"><b id="d">0</b><span>Days</span></div><div class="box"><b id="h">0</b><span>Hours</span></div>
+    <div class="box"><b id="m">0</b><span>Minutes</span></div><div class="box"><b id="s">0</b><span>Seconds</span></div>
+  </div>
+</div></section>
+
+<!-- ============ SECTION 5: VENUE ============ -->
+<section id="venue"><div class="wrap reveal">
+  <h2>The Venue</h2>
+  <svg class="divider" data-kolam viewBox="0 0 320 24" aria-hidden="true"></svg>
+  <p data-k="venueName"></p>
+  <div class="map"><iframe id="mapFrame" title="Venue map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  <a class="btn" id="dirBtn" target="_blank" rel="noopener">Get Directions</a>
+</div></section>
+
+
+<!-- ============ WISHES ============ -->
+<section id="wishes" class="paper"><div class="wrap reveal">
+  <h2>Wishes for the Couple</h2>
+  <form class="wishbox" id="wishForm">
+    <label for="wName">Your name</label>
+    <input id="wName" maxlength="50" required>
+    <label for="wText">Your wishes for their marriage</label>
+    <textarea id="wText" rows="3" maxlength="300" required></textarea>
+    <button class="btn" type="submit">Send wishes</button>
+    <p id="wStatus" role="status"></p>
+  </form>
+  <p id="wCount" aria-live="polite"></p>
+  <ul class="wishbox" id="wishList" tabindex="0" aria-label="Wishes from guests"></ul>
+  <div class="wishbox" id="wNav" hidden>
+    <button type="button" id="wPrev" aria-label="Previous wishes">←</button>
+    <button type="button" id="wNext" aria-label="Next wishes">→</button>
+  </div>
+</div></section>
+
+<dialog id="thanks" aria-labelledby="tTitle">
+  <h2 id="tTitle">Thank you!</h2>
+  <p id="tMsg"></p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+
+<!-- ============ SECTION 7: CLOSING ============ -->
+<section id="close"><div class="wrap reveal">
+  <div class="mandala" data-mandala style="width:110px;margin:0 auto 1rem"></div>
+  <h2>Your Presence Will Make Our Celebration More Special</h2>
+  <p data-k="thanks"></p>
+  <div class="names"><span data-k="bride"></span> &amp; <span data-k="groom"></span></div>
+  <p class="script" style="font-size:2rem;color:var(--gold);margin-top:1rem">With Love and Best Wishes</p>
+  <a class="btn" id="shareBtn" target="_blank" rel="noopener">Share on WhatsApp</a>
+</div></section>
+<footer data-k="footer"></footer>
+</main>
+
+<button class="fab" id="music" aria-label="Mute or unmute music">🔊</button>
+<a class="fab" id="wa" target="_blank" rel="noopener" aria-label="Share on WhatsApp">✆</a>
+
+<!-- Reusable lamp (deepam) illustration -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="lamp" fill="none" stroke="#c9a24b" stroke-width="2"><path d="M60 14c10 14 10 22 0 30-10-8-10-16 0-30z" fill="#f0d58c"/><path d="M20 62h80c0 20-18 30-40 30S20 82 20 62z" fill="#6b0f1a"/><path d="M45 92h30v10H45z M35 102h50v8H35z" fill="#6b0f1a"/><circle cx="60" cy="72" r="5" fill="#f0d58c"/></g></defs></svg>
+
+<script>
+/* =====================================================================
+   CUSTOMIZE HERE — edit all names, dates, venue and photos in this block
+   ===================================================================== */
+const CONFIG = {
+  bride: "Sahana",                         // <-- EDIT bride name
+  groom: "Sasikumar",                         // <-- EDIT groom name
+  brideParents: "Daughter of Mr. & Mrs. (Kumar & Jyothi)",   // <-- EDIT
+  groomParents: "Son of Mr. & Mrs. (Balaraman & Kumuthavalli)",        // <-- EDIT
+  tamilTitle: "திருமண அழைப்பிதழ்",
+  welcomeLine: "Together with our families",
+  heading: "Wedding Invitation",
+  welcomeDates: "09 & 10 February 2027 · Mangalampet",
+  blessTamil: "இறைவன் அருளுடன்",
+  inviteTitle: "With Joy in Our Hearts",
+  inviteMsg1: "With the blessings of the Almighty and our beloved elders, we joyfully invite you to share in the happiness of the wedding of",
+  inviteMsg2: "Come, bless the couple and be a part of the traditions, laughter and love that will begin their new journey together.",
+  blessing: "May love, health and happiness bless this union for a lifetime.",
+  recDate: "09 February 2027", recTime: "Night",
+  wedDate: "10 February 2027", wedTime: "Morning 06:00 AM - 07:30 AM",
+  place: "Mangalampet, Vridhachalam",
+  venueName: "Sri Math Ramanujur Koodam, Mangalampet, Vridhachalam, Tamil Nadu",
+  mapQuery: "Bajanai Mandapam, Mangalampet, Vriddhachalam, Tamil Nadu",   // <-- Google Maps search text (use exact hall name for pin-point)
+  thanks: "Thank you for your love, prayers and blessings. We look forward to celebrating with you and creating memories we will cherish forever.",
+  footer: "Made with love · Mangalampet, Vridhachalam · 2027",
+  weddingDate: "2027-02-11T09:00:00+05:30",    // <-- countdown target (11 Feb 2027, 9:00 AM IST)
+  shareText: "You are warmly invited to our wedding! Reception: 10 Feb 2027 (Night). Marriage: 11 Feb 2027 (Morning), Mangalampet, Vridhachalam.",
+  /* Gallery: replace "" with your photo URL or file name, e.g. "photos/one.jpg" */
+  photos: [
+    {src:"", cap:"Our First Meeting"}, {src:"", cap:"Together Always"}, {src:"", cap:"Festival Smiles"},
+    {src:"", cap:"The Proposal"}, {src:"", cap:"Family Blessings"}, {src:"", cap:"Forever Begins"}
+  ],
+  /* Music: leave "" for the built-in soft Tamil-style melody, or set an mp3 link/file e.g. "music/nadaswaram.mp3" */
+  musicFile: ""
+};
+
+/* ---------- Fill all text ---------- */
+document.querySelectorAll('[data-k]').forEach(e=>e.textContent=CONFIG[e.dataset.k]);
+
+/* ---------- Decorative SVG generators ---------- */
+function mandala(c1='#c9a24b'){let p='';
+  for(let r=0;r<3;r++)for(let i=0;i<(16+r*8);i++){const n=16+r*8;
+    p+=`<ellipse cx="100" cy="${52-r*13}" rx="${7-r}" ry="${22-r*5}" transform="rotate(${i*360/n} 100 100)"/>`}
+  return `<svg viewBox="0 0 200 200" fill="none" stroke="${c1}" stroke-width="1.2" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="90" stroke-dasharray="2 4"/>${p}<circle cx="100" cy="100" r="14" fill="${c1}"/></svg>`}
+document.querySelectorAll('[data-mandala]').forEach(e=>e.innerHTML=mandala());
+document.getElementById('loadArt').innerHTML=mandala('#f0d58c');
+/* Kolam-style dotted divider with diamond loops */
+document.querySelectorAll('[data-kolam]').forEach(s=>{let d='';
+  for(let i=0;i<9;i++){const x=20+i*35;d+=`<circle cx="${x}" cy="12" r="2.2" fill="#c9a24b"/>`;
+    if(i<8)d+=`<path d="M${x} 12q17.5-14 35 0q-17.5 14-35 0z" fill="none" stroke="#c9a24b" stroke-width="1.2"/>`}
+  s.innerHTML=d});
+
+
+/* ---------- Map, directions, WhatsApp ---------- */
+const q=encodeURIComponent(CONFIG.mapQuery);
+document.getElementById('mapFrame').src=`https://maps.google.com/maps?q=${q}&output=embed`;
+document.getElementById('dirBtn').href=`https://www.google.com/maps/dir/?api=1&destination=${q}`;
+const waLink='https://wa.me/?text='+encodeURIComponent(CONFIG.shareText+' '+location.href);
+document.getElementById('shareBtn').href=waLink;document.getElementById('wa').href=waLink;
+
+/* ---------- Floating petals ---------- */
+const pet=document.getElementById('petals'),cols=['#f4a6b4','#f9d1d8','#f0d58c','#e98a9c','#fff0f2'];
+for(let i=0;i<16;i++){const e=document.createElement('i');e.className='petal';
+  const s=10+Math.random()*14;
+  e.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;background:${cols[i%5]};animation-duration:${9+Math.random()*10}s;animation-delay:${-Math.random()*15}s;--dx:${(Math.random()*160-80)}px`;
+  pet.appendChild(e)}
+
+/* ---------- Countdown ---------- */
+const target=new Date(CONFIG.weddingDate).getTime();
+function tick(){let t=Math.max(0,target-Date.now());
+  const v={d:Math.floor(t/864e5),h:Math.floor(t/36e5)%24,m:Math.floor(t/6e4)%60,s:Math.floor(t/1e3)%60};
+  for(const k in v)document.getElementById(k).textContent=String(v[k]).padStart(2,'0')}
+tick();setInterval(tick,1000);
+
+/* ---------- Music: soft pentatonic (Mohanam-style) generated with Web Audio ---------- */
+let ctx,gain,playing=false,timer,audioEl;
+const scale=[261.6,293.7,329.6,392,440,523.3,587.3,659.3];   // S R2 G3 P D2 S' R2' G3'
+function note(f,t,d){const o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=f;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.18,t+.04);g.gain.exponentialRampToValueAtTime(.001,t+d);
+  o.connect(g).connect(gain);o.start(t);o.stop(t+d)}
+function phrase(){const t=ctx.currentTime+.05;let i=Math.floor(Math.random()*5);
+  for(let k=0;k<8;k++){i=Math.max(0,Math.min(7,i+Math.floor(Math.random()*5)-2));note(scale[i],t+k*.55,1.8)}
+  note(130.8,t,5);note(196,t,5)}                               // drone (Sa-Pa)
+function startMusic(){
+  if(CONFIG.musicFile){audioEl=audioEl||Object.assign(new Audio(CONFIG.musicFile),{loop:true,volume:.5});audioEl.play().catch(()=>{});}
+  else{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();gain=gain||Object.assign(ctx.createGain(),{});gain.gain.value=.5;gain.connect(ctx.destination);
+    ctx.resume();phrase();timer=setInterval(phrase,4400)}
+  playing=true;btn.textContent='🔊'}
+function stopMusic(){if(audioEl)audioEl.pause();clearInterval(timer);if(ctx)ctx.suspend();playing=false;btn.textContent='🔇'}
+const btn=document.getElementById('music');
+btn.onclick=()=>playing?stopMusic():(ctx&&!CONFIG.musicFile?(ctx.resume(),phrase(),timer=setInterval(phrase,4400),playing=true,btn.textContent='🔊'):startMusic());
+
+/* ---------- Open invitation ---------- */
+document.getElementById('openBtn').onclick=()=>{
+  document.getElementById('main').classList.add('show');
+  document.querySelectorAll('.fab').forEach(f=>f.classList.add('show'));
+  startMusic();observe();
+  document.getElementById('invite').scrollIntoView({behavior:'smooth'})};
+
+/* ---------- Scroll reveal ---------- */
+function observe(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}
+
+/* ---------- Guest wishes ---------- */
+const WISHES_URL="https://script.google.com/macros/s/AKfycbxgYVa0NchsaFDUwXkupgEBP6WdGF7t4XrsK2Fv0opinzaFxYP7SJnu8GzSsq9nL0Oy/exec";
+const list=document.getElementById('wishList'),status_=document.getElementById('wStatus');
+let wishes=[];
+const prev=document.getElementById('wPrev'),next=document.getElementById('wNext');
+function arrows(){
+  prev.disabled=list.scrollLeft<5;
+  next.disabled=list.scrollLeft+list.clientWidth>=list.scrollWidth-5}
+const turn=d=>list.scrollBy({left:d*(list.clientWidth+16),behavior:'smooth'});
+prev.onclick=()=>turn(-1);next.onclick=()=>turn(1);
+list.addEventListener('scroll',arrows);window.addEventListener('resize',arrows);
+new ResizeObserver(arrows).observe(list);
+function drawWishes(){
+  document.getElementById('wNav').hidden=wishes.length<=5;
+  requestAnimationFrame(arrows);
+  const n=wishes.length;
+  document.getElementById('wCount').textContent=n+(n===1?' wish':' wishes')+(n>5?' · use the arrow to see more':'');
+  list.replaceChildren(...(wishes.length?wishes:[{name:'',text:'Be the first to bless the couple.'}]).map(w=>{
+    const li=document.createElement('li'),b=document.createElement('strong');
+    b.textContent=w.name;li.append(b,String(w.text));return li}))}
+async function loadWishes(){
+  try{
+    wishes=WISHES_URL?await (await fetch(WISHES_URL)).json():JSON.parse(localStorage.getItem('wishes')||'[]');
+  }catch(e){status_.textContent='Earlier wishes could not be loaded. Please refresh.'}
+  drawWishes()}
+document.getElementById('wishForm').onsubmit=async e=>{
+  e.preventDefault();
+  const form=e.target,send=form.querySelector('button');
+  const w={name:document.getElementById('wName').value.trim(),text:document.getElementById('wText').value.trim()};
+  if(!w.name||!w.text){status_.textContent='Please enter your name and wishes.';return}
+  wishes.unshift(w);drawWishes();list.scrollLeft=0;send.disabled=true;status_.textContent='Sending…';
+  try{
+    if(WISHES_URL){const r=await fetch(WISHES_URL,{method:'POST',body:JSON.stringify(w)});if(!r.ok)throw 0}
+    else localStorage.setItem('wishes',JSON.stringify(wishes));
+    form.reset();status_.textContent='';
+    document.getElementById('tMsg').textContent=`Dear ${w.name}, thank you for your lovely wishes. ${CONFIG.bride} and ${CONFIG.groom} warmly invite you to their marriage on ${CONFIG.wedDate}, ${CONFIG.wedTime}, at ${CONFIG.venueName}.`;
+    document.getElementById('thanks').showModal();
+  }catch(err){wishes.splice(wishes.indexOf(w),1);drawWishes();status_.textContent='Your wishes were not sent. Please try again.'}
+  send.disabled=false};
+loadWishes();
+
+/* ---------- Hide loader ---------- */
+window.addEventListener('load',()=>setTimeout(()=>document.getElementById('loader').classList.add('done'),1400));
+</script>
+</body>
+</html>
