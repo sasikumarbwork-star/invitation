@@ -135,6 +135,20 @@ h1,h2,h3{overflow-wrap:break-word}
   footer{padding-bottom:140px}
 }
 html,body{overflow-x:clip}
+/* ---------- Phone fixes ---------- */
+#main,section,footer{max-width:100%}
+section{overflow:hidden}
+#welcome{grid-template-columns:minmax(0,1fr);justify-items:center}
+#welcome .frame{min-width:0}
+#welcome .names{font-size:clamp(2.2rem,11vw,4.6rem);overflow-wrap:anywhere}
+@media (max-width:480px){
+  #welcome .names span,#welcome .names i{display:block}
+  #welcome small{font-size:1rem;letter-spacing:.08em}
+}
+#welcome,#petals{contain:paint}
+@media (max-width:600px){
+  #welcome .mandala{width:70%;left:15%;margin:0;top:calc(50% - 35vw)}
+}
 </style>
 </head>
 <body>
