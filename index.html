@@ -149,6 +149,11 @@ section{overflow:hidden}
 @media (max-width:600px){
   #welcome .mandala{width:70%;left:15%;margin:0;top:calc(50% - 35vw)}
 }
+@media (max-width:900px){
+  #welcome .mandala{display:none}
+  .reveal{transform:none}
+}
+@supports (min-height:100dvh){#welcome{min-height:100dvh}}
 </style>
 </head>
 <body>
